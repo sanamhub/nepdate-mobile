@@ -193,7 +193,7 @@ The Upcoming and Converter audits tolerate nothing. Settings and About tolerate 
 | Settings | Dynamic Type on the toolbar title and Close | 2 | Both use system text styles; the audit reports partial support |
 | About | Dynamic Type on the toolbar title and the combined info rows | 3, 2 at `.accessibility2` | The audit reports partial support for the system text styles |
 
-Each About info row is one accessibility element, so VoiceOver reads "Library version, 1.0.0-rc.1".
+Each About info row is one accessibility element, so VoiceOver reads "Library version, 1.0.0".
 Read on its own, the audit flags a bare version label as not human-readable.
 
 The day sheet now shows "Date copied" for two seconds and posts one VoiceOver announcement when
@@ -202,7 +202,7 @@ Copy date is tapped. `daydetail.copied.png` records the confirmation.
 ## The nepdate-swift pin
 
 `Packages/CalendarKit/Package.swift` and `Packages/CalendarUI/Package.swift` depend on
-`nepdate-swift` at the exact version `1.0.0-rc.1`.
+`nepdate-swift` at the exact version `1.0.0`.
 
 The version appears once more in `project.yml`. Xcode links package products per target, and the
 test bundle imports `NepDate` and `NepDatePatro` directly to compare the month layout with the

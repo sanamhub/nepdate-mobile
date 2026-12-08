@@ -6,6 +6,10 @@ All notable changes to the iOS app. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- nepdate-swift is pinned to 1.0.0, and About shows that version.
+
 ### Fixed
 
 - The month pager no longer lets a quick pair of swipes across its window recentre start from the
@@ -30,20 +34,20 @@ All notable changes to the iOS app. The format follows
 - The Today widget reads the shared settings for its day, language and digits.
 - The month screen: `TabView` with Month, Upcoming and Converter, month paging, the BS 1901 to 2199
   picker, the Today button, day selection, VoiceOver labels and the list
-  layout at accessibility text sizes (MR-01, MR-10).
+  layout at accessibility text sizes.
 - Six reference snapshots of Asoj 2083 in light, dark, Nepali, `.xxxLarge` and `.accessibility2`,
   compared with `swift-snapshot-testing` 1.19.6.
 - XCUITests that check the pager opens on today, the picker reaches both ends of BS 1901 to 2199,
   the pager keeps the swiped month across its window recentre, and the accessibility audit has only
   the tolerated findings, counted exactly per category on the grid and the list.
-- The day detail sheet (MR-02): the BS and AD dates, the Devanagari line in English, weekday,
+- The day detail sheet: the BS and AD dates, the Devanagari line in English, weekday,
   tithi, public holiday and every event with its scope; Add to calendar through
   `EKEventEditViewController`; Copy date; and the no-data message outside coverage.
 - Four day sheet reference snapshots (light, dark, Nepali, `.accessibility2`), and Swift Testing on
   the day view model, the all-day EKEvent and the pasteboard.
 - A day sheet XCUITest that taps Asoj 25, checks the spoken fields, taps Copy date and audits the
   sheet with no tolerated findings.
-- Upcoming (MR-03), Converter (MR-04), Settings (MR-06, MR-07) and About (MR-12), with the
+- Upcoming, Converter, Settings and About, with the
   `DayDetail` day sheet, the system per-app language row, the Nepal time suggestion, the five
   allow-listed links, the injected webcal row and Copy diagnostic info.
 - Sixteen reference snapshots of Upcoming, Converter, Settings and About in light, dark, Nepali
@@ -52,16 +56,16 @@ All notable changes to the iOS app. The format follows
   translated `ne` value.
 - The widget timeline: one entry for the build instant and one at each of the next seven local
   midnights, with the day, the next holiday and the next four events.
-- W-01 Today and W-02 Today and upcoming, with the holiday mark, the Nepal label, the coverage
+- The Today and the Today and upcoming widgets, with the holiday mark, the Nepal label, the coverage
   footer and `nepdate://` links. Eight widget reference snapshots, 35 in total.
 - The app opens `nepdate://today` on today's month and `nepdate://day/<date>` on that day's detail;
   a malformed or unknown link opens the app where it was.
-- W-03 Month widget at `systemLarge`: the BS grid with AD numerals, holiday marks, event dots and
+- The Month widget at `systemLarge`: the BS grid with AD numerals, holiday marks, event dots and
   the today ring, Previous, Today and Next buttons, and a link on every day. The chosen month is
   kept for the day only, so the first entry after midnight shows the current month.
-- W-04 Lock Screen widgets: inline, circular and rectangular, with the holiday underline and the
+- Lock Screen widgets: inline, circular and rectangular, with the holiday underline and the
   next holiday's day count.
-- W-05 controls "Open converter" and "Open today" for Control Center, the Lock Screen and the
+- The controls "Open converter" and "Open today" for Control Center, the Lock Screen and the
   Action button. `nepdate://converter` opens the Converter.
 - The widgets reload after a settings change, on the first activation of a new day and when the
   time zone or clock changes.
@@ -81,6 +85,6 @@ All notable changes to the iOS app. The format follows
 - Light secondary text is 0.33 white (7.55:1 on the background).
 - The month bar keeps Settings and the Today button, and the Previous month and Next month buttons
   are gone. Paging is by swipe, by the pager's named VoiceOver actions and by the hardware arrow
-  keys, all of which stop at the ends of the range (MR-01 AC5). On a month away from today the bar
+  keys, all of which stop at the ends of the range. On a month away from today the bar
   had four items, and at accessibility2 the system moved a paging button into its More menu.
 

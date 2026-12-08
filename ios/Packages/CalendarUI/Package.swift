@@ -19,7 +19,7 @@ let package = Package(
     .package(path: "../CalendarKit"),
     .package(
       url: "https://github.com/sanamhub/nepdate-swift.git",
-      exact: "1.0.0-rc.1"
+      exact: "1.0.0"
     ),
   ],
   targets: [

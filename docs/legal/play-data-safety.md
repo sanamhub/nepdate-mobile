@@ -1,7 +1,7 @@
 # Play Data safety answers
 
 Draft for the Play Console Data safety form. Applies to `np.nepdate`, versionCode 1. The answers
-come from ADR-0007 and `docs/product/privacy-policy.md`; change them only with a new privacy review.
+come from the privacy policy, `docs/product/privacy-policy.md`; change them only with a new privacy review.
 
 | Question | Answer |
 |---|---|

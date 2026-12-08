@@ -15,5 +15,4 @@ Include the app, the version, the device and OS, and the steps to reproduce the 
 get a reply within 7 days.
 
 If the report concerns a wrong date, holiday or tithi, say so. The calendar data comes from
-[sanamhub/nepdate](https://github.com/sanamhub/nepdate), so a data fix goes there first
-(ADR-0003).
+[sanamhub/nepdate](https://github.com/sanamhub/nepdate), so a data fix goes there first.

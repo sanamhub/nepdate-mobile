@@ -26,8 +26,7 @@ news, no horoscope, no network.
 Neither app is released yet.
 
 - **Android:** feature complete for a first closed test. It goes to a Google Play closed test with
-  at least 12 testers for 14 days, the rule for new personal developer accounts
-  ([ADR-0009](https://github.com/sanamhub/nepdate-mobile/blob/main/docs/adr/0009-distribution-and-releases.md)),
+  at least 12 testers for 14 days, the rule for new personal developer accounts,
   once the developer account exists. F-Droid, IzzyOnDroid and GitHub Releases follow.
 - **iOS:** built and tested in CI on every change, with snapshot and UI tests, but not
   distributed. There is no TestFlight or App Store release for now.
@@ -47,8 +46,8 @@ the core (conversion, formatting) and the patro (tithi, holidays, events).
 
 | App | Library | How it is pulled in |
 |---|---|---|
-| iOS | [nepdate-swift](https://github.com/sanamhub/nepdate-swift) | SwiftPM, pinned to the exact version `1.0.0-rc.1` in [`ios/project.yml`](https://github.com/sanamhub/nepdate-mobile/blob/main/ios/project.yml) and the two local packages |
-| Android | [nepdate-kotlin](https://github.com/sanamhub/nepdate-kotlin) | Maven Central, `io.github.sanamhub:nepdate` and `io.github.sanamhub:nepdate-patro` at `1.0.0-rc.1`, from the [version catalog](https://github.com/sanamhub/nepdate-mobile/blob/main/android/gradle/libs.versions.toml) ([ADR-0003](https://github.com/sanamhub/nepdate-mobile/blob/main/docs/adr/0003-calendar-libraries-and-data.md)) |
+| iOS | [nepdate-swift](https://github.com/sanamhub/nepdate-swift) | SwiftPM, pinned to the exact version `1.0.0` in [`ios/project.yml`](https://github.com/sanamhub/nepdate-mobile/blob/main/ios/project.yml) and the two local packages |
+| Android | [nepdate-kotlin](https://github.com/sanamhub/nepdate-kotlin) | Maven Central, `io.github.sanamhub:nepdate` and `io.github.sanamhub:nepdate-patro` at `1.0.0`, from the [version catalog](https://github.com/sanamhub/nepdate-mobile/blob/main/android/gradle/libs.versions.toml) |
 
 The data and its rules live in the hub, [sanamhub/nepdate](https://github.com/sanamhub/nepdate),
 which also lists every package in [all languages](https://github.com/sanamhub/nepdate#packages).
@@ -69,7 +68,7 @@ which also lists every package in [all languages](https://github.com/sanamhub/ne
 ```
 android/        Gradle project: one :app module with Glance widgets
 ios/            XcodeGen project.yml, app, widget extension, local SwiftPM packages
-docs/product/   requirements (MR-xx), design system, widget catalogue, privacy policy
+docs/product/   requirements, design system, widget catalogue, privacy policy
 docs/adr/       decisions for both apps
 docs/legal/     store declarations and open legal questions
 docs/plan/      phases and tasks with acceptance criteria
