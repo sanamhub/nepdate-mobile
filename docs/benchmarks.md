@@ -1,6 +1,6 @@
 # Benchmarks
 
-MR-09 targets: cold start to a drawn month grid ≤ 400 ms on the iPhone 12 and the Galaxy A15 class,
+Targets: cold start to a drawn month grid ≤ 400 ms on the iPhone 12 and the Galaxy A15 class,
 ≤ 1 s on the Android Go class; month swipe holds 60 fps on the A15 class; universal APK ≤ 8 MB and
 store download ≤ 6 MB.
 

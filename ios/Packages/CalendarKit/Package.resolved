@@ -1,13 +1,13 @@
 {
-  "originHash" : "2a75e75e24d098fbb6badecd4cd757b4b9b93a1bfcc47f50ee26db800070fc6e",
+  "originHash" : "06e74da2e43ee5c6c93fcb1d60163be3a92ae623a4d678fe23525b76aee9f790",
   "pins" : [
     {
       "identity" : "nepdate-swift",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/sanamhub/nepdate-swift.git",
       "state" : {
-        "revision" : "f0ebf1a73c38c84739e5a433e55f0d5328f6555a",
-        "version" : "1.0.0-rc.1"
+        "revision" : "22ccfc7e03820739df7bc5458688fa95c9cddbe6",
+        "version" : "1.0.0"
       }
     }
   ],

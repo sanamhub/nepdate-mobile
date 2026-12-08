@@ -27,7 +27,7 @@ The public releases wait on the owner, the Apple account and the two open legal 
 
 ## Shared
 
-- Both apps use `nepdate 1.0.0-rc.1`. A follow-up change moves them to 1.0.0 when it is tagged.
+- Both apps use `nepdate 1.0.0`.
 - The bundled Android holiday data passes the 183-day gate until 2027-06-03. Tithi ends
   2027-04-13 and only warns.
 - The two open rows in `docs/legal/README.md` gate any public release.
