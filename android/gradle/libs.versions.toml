@@ -22,7 +22,7 @@ ktlint = "14.2.0"
 # ADR-0009: Gradle Play Publisher uploads the signed AAB to the internal track.
 play = "4.1.1"
 # No stable detekt release supports Kotlin 2.4; 2.0.0-alpha.6 is the newest published plugin.
-detekt = "2.0.0-alpha.6"
+detekt = "2.0.0-alpha.7"
 
 [libraries]
 androidx-core-ktx = { module = "androidx.core:core-ktx", version.ref = "core-ktx" }
