@@ -8,6 +8,12 @@ updates:
       interval: weekly
     cooldown:
       default-days: 14
+    groups:
+      # init and analyze must move together, or CodeQL fails on the version mismatch.
+      codeql:
+        patterns: ["github/codeql-action*"]
+      minor-and-patch:
+        update-types: [minor, patch]
 
   - package-ecosystem: gradle
     directory: "/android"
@@ -15,6 +21,9 @@ updates:
       interval: weekly
     cooldown:
       default-days: 14
+    groups:
+      minor-and-patch:
+        update-types: [minor, patch]
 
 # No Swift entries on purpose. The iOS dependency pins live in four places that Dependabot cannot
 # keep in step: exact versions in Packages/CalendarKit/Package.swift and Packages/CalendarUI/
