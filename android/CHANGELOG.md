@@ -6,6 +6,11 @@ All notable changes to the Android app. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- The About subscription row shares `https://patro.nepdate.com/holidays.ics` as text, so a calendar
+  app can subscribe to the public holiday feed. The app shares the address and never fetches it.
+
 ### Changed
 
 - The app uses nepdate-kotlin 1.0.0, and About shows that version.
