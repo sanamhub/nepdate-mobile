@@ -23,11 +23,10 @@ news, no horoscope, no network.
 
 ## Coming soon
 
-Neither app is released yet.
+Neither app is in a store yet.
 
-- **Android:** feature complete for a first closed test. It goes to a Google Play closed test with
-  at least 12 testers for 14 days, the rule for new personal developer accounts,
-  once the developer account exists. F-Droid, IzzyOnDroid and GitHub Releases follow.
+- **Android:** in closed beta, used every day by a small circle of testers. Google Play, F-Droid,
+  IzzyOnDroid and GitHub Releases follow.
 - **iOS:** built and tested in CI on every change, with snapshot and UI tests, but not
   distributed. There is no TestFlight or App Store release for now.
 
